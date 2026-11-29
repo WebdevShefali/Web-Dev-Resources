@@ -318,6 +318,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 
 ## Others
 
+- [Aethel](https://aethel.pro/practice) - Free interview practice for developer roles and levels, no account; each answer gets an instant check that quotes your own words.
 - [APPLORE PNG to SVG](https://applore.app/png-to-svg) - Free PNG to SVG converter for icons and logos, runs in the browser with no sign-up.
 - [AppScreen](https://appscreen.pro) - Free App Store and Google Play screenshot maker that runs in the browser.
 - [Article Banner](https://articlebanner.com/)
