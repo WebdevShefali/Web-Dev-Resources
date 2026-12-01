@@ -328,6 +328,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [Markdown Preview](https://freecodetools.org/markdown-preview/)
 - [Mint 3D Viewer](https://mint.gg/3d-viewer) - Free online 3D viewer that opens STL, OBJ, FBX, PLY and GLB files in the browser, no sign-up.
 - [Nutilz](https://nutilz.com)
+- [PdfWord](https://pdfwordtools.pages.dev) - 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 - [Snippet Editor](https://snippeteditor.com/)
 - [Unix Timestamp Converter](https://icodelab.dev/en/tools/unix-timestamp) - Convert Unix timestamps to dates and back in any IANA time zone, with auto-detection of seconds, milliseconds, microseconds and nanoseconds.
 - [URL Shortener](https://cliow.com/)
