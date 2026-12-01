@@ -318,6 +318,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 
 ## Others
 
+- [12happy](https://www.12hpy.com/?utm_source=webdevshefali&utm_medium=github-list) - Uptime monitoring for websites, APIs and servers, with public status pages. Free plan: 50 monitors checked every 5 minutes.
 - [APPLORE PNG to SVG](https://applore.app/png-to-svg) - Free PNG to SVG converter for icons and logos, runs in the browser with no sign-up.
 - [AppScreen](https://appscreen.pro) - Free App Store and Google Play screenshot maker that runs in the browser.
 - [Article Banner](https://articlebanner.com/)
