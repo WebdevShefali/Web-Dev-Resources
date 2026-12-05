@@ -67,6 +67,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [Public APIs](https://publicapis.io/)
 - [Reddit API](https://www.reddit.com/dev/api/)
 - [REST Countries API](https://restcountries.com/)
+- [Tempboxy API](https://tempboxy.com/temp-mail-api)
 - [TV Maze API](https://www.tvmaze.com/api)
 - [Unsplash API](https://unsplash.com/developers)
 - [VirusTotal API](https://developers.virustotal.com/reference)
@@ -319,6 +320,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 ## Others
 
 - [12happy](https://www.12hpy.com/?utm_source=webdevshefali&utm_medium=github-list) - Uptime monitoring for websites, APIs and servers, with public status pages. Free plan: 50 monitors checked every 5 minutes.
+- [Aethel](https://aethel.pro/practice) - Free interview practice for developer roles and levels, no account; each answer gets an instant check that quotes your own words.
 - [APPLORE PNG to SVG](https://applore.app/png-to-svg) - Free PNG to SVG converter for icons and logos, runs in the browser with no sign-up.
 - [AppScreen](https://appscreen.pro) - Free App Store and Google Play screenshot maker that runs in the browser.
 - [Article Banner](https://articlebanner.com/)
@@ -329,6 +331,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [Markdown Preview](https://freecodetools.org/markdown-preview/)
 - [Mint 3D Viewer](https://mint.gg/3d-viewer) - Free online 3D viewer that opens STL, OBJ, FBX, PLY and GLB files in the browser, no sign-up.
 - [Nutilz](https://nutilz.com)
+- [PdfWord](https://pdfwordtools.pages.dev) - 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 - [Snippet Editor](https://snippeteditor.com/)
 - [Unix Timestamp Converter](https://icodelab.dev/en/tools/unix-timestamp) - Convert Unix timestamps to dates and back in any IANA time zone, with auto-detection of seconds, milliseconds, microseconds and nanoseconds.
 - [URL Shortener](https://cliow.com/)
