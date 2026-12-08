@@ -331,6 +331,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [iLoveDevTool](https://www.ilovedevtool.com/en-US) - Free online code playgrounds for Python, PHP, Java, C++ and Go with interactive stdin and multi-file projects, plus JSON/XML converters, formatters, text diff and regex testing. No signup.
 - [JFIF to JPG](https://jfiftojpg.app/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list&utm_content=webdevshefali) - Convert JFIF images to JPG or PNG in the browser, no upload, no re-compression.
 - [Kite](https://kite.new) - Design tool your AI agents and your team share: Claude, ChatGPT, Cursor or Codex draw real, editable layers through a hosted MCP server, and any frame copies out as HTML, React or Tailwind. Free plan.
+- [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Free browser-local checks for authentication, quota, rate-limit and SSE failures in saved AI API responses; no account or API calls.
 - [Markdown Preview](https://freecodetools.org/markdown-preview/)
 - [Mint 3D Viewer](https://mint.gg/3d-viewer) - Free online 3D viewer that opens STL, OBJ, FBX, PLY and GLB files in the browser, no sign-up.
 - [Nutilz](https://nutilz.com)
