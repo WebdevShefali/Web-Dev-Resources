@@ -44,6 +44,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 
 ## APIs 🔥
 
+- [AllRatesToday API](https://allratestoday.com/open-api/)
 - [Chuck Norris Jokes API](https://api.chucknorris.io/)
 - [CloudConvert API](https://cloudconvert.com/api/v2)
 - [CoinPaprika API](https://coinpaprika.com/api/)
