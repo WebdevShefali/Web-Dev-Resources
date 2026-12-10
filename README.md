@@ -193,6 +193,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [BootstrapTaste](https://bootstraptaste.com/)
 - [Bootswatch](https://bootswatch.com/)
 - [Cruip](https://cruip.com/)
+- [File For Freelance](https://freedl.pages.dev/)
 - [Free-CSS](https://www.free-css.com/)
 - [FreeHTML5](https://freehtml5.co/)
 - [HTML5UP](https://html5up.net/)
