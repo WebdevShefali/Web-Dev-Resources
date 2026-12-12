@@ -145,6 +145,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [1001FreeFonts](https://www.1001freefonts.com/)
 - [AbstractFonts](https://www.abstractfonts.com/)
 - [DaFont](https://www.dafont.com/)
+- [Design Details Typography](https://designdetails.io/typography)
 - [DevFonts](https://devfonts.gafi.dev/)
 - [FontFabric](https://www.fontfabric.com/)
 - [Fontjoy](https://fontjoy.com/)
