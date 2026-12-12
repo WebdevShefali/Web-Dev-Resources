@@ -330,6 +330,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [BestJSON JSON Viewer](https://bestjson.com/json-viewer) - Explore nested JSON as a searchable tree and inspect keys, values and paths.
 - [CSS to Tailwind CSS Converter](https://styleshift.shefali.dev/)
 - [Devtoolry](https://devtoolry.com/) - 300+ free developer, PDF, image and SEO tools that run in the browser, including JSON/CSS formatters, a regex tester and online compilers. No sign-up, files stay on your device.
+- [FairValid](https://fairvalid.com/help/api) - Email verification through a dashboard, REST API and hosted MCP. Account required; eligible accounts receive 300 shared free credits monthly, with paid top-ups available.
 - [iLoveDevTool](https://www.ilovedevtool.com/en-US) - Free online code playgrounds for Python, PHP, Java, C++ and Go with interactive stdin and multi-file projects, plus JSON/XML converters, formatters, text diff and regex testing. No signup.
 - [JFIF to JPG](https://jfiftojpg.app/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list&utm_content=webdevshefali) - Convert JFIF images to JPG or PNG in the browser, no upload, no re-compression.
 - [Kite](https://kite.new) - Design tool your AI agents and your team share: Claude, ChatGPT, Cursor or Codex draw real, editable layers through a hosted MCP server, and any frame copies out as HTML, React or Tailwind. Free plan.
