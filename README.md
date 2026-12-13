@@ -334,6 +334,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [JFIF to JPG](https://jfiftojpg.app/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list&utm_content=webdevshefali) - Convert JFIF images to JPG or PNG in the browser, no upload, no re-compression.
 - [Kite](https://kite.new) - Design tool your AI agents and your team share: Claude, ChatGPT, Cursor or Codex draw real, editable layers through a hosted MCP server, and any frame copies out as HTML, React or Tailwind. Free plan.
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Free browser-local checks for authentication, quota, rate-limit and SSE failures in saved AI API responses; no account or API calls.
+- [LocalFileKit](https://www.getlocalfilekit.com) - Free image, PDF, audio and video tools for preparing web assets (compress, resize, convert to WebP/AVIF, merge or split PDFs, video to GIF) that run in the browser. Files never leave the device, no sign-up.
 - [Markdown Preview](https://freecodetools.org/markdown-preview/)
 - [Mint 3D Viewer](https://mint.gg/3d-viewer) - Free online 3D viewer that opens STL, OBJ, FBX, PLY and GLB files in the browser, no sign-up.
 - [NoCert](https://nocert.io/) - Monitors public and internal TLS certificates and sends expiry alerts. Free plan for professional use: 50 active certificates; account required.
