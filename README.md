@@ -339,6 +339,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [NoCert](https://nocert.io/) - Monitors public and internal TLS certificates and sends expiry alerts. Free plan for professional use: 50 active certificates; account required.
 - [Nutilz](https://nutilz.com)
 - [PdfWord](https://pdfwordtools.pages.dev) - 61 free PDF tools that run 100% in your browser, no signup, no watermark.
+- [ShortURL Wiki](https://shorturl.wiki/en/url-shortener) - Free accountless URL shortener with copy and QR-code output and recent links saved in the current browser. Optional paid API plans.
 - [Snippet Editor](https://snippeteditor.com/)
 - [Unix Timestamp Converter](https://icodelab.dev/en/tools/unix-timestamp) - Convert Unix timestamps to dates and back in any IANA time zone, with auto-detection of seconds, milliseconds, microseconds and nanoseconds.
 - [URL Shortener](https://cliow.com/)
