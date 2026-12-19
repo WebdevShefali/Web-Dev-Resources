@@ -245,6 +245,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 
 ### Websites
 
+- [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/)
 - [Codecademy](https://www.codecademy.com/)
 - [Coursera](https://www.coursera.org/)
 - [freeCodeCamp](https://www.freecodecamp.org/)
