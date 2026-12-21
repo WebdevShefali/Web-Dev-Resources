@@ -55,6 +55,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [GetYouTubeTranscript API](https://getyoutubetranscript.com/docs)
 - [GIPHY API](https://developers.giphy.com/docs/sdk)
 - [GitHub API](https://docs.github.com/en/rest)
+- [Google Lens Scraper API (Apify)](https://apify.com/johnvc/google-lens-api)
 - [IPStack](https://ipstack.com/)
 - [Marvel API](https://developer.marvel.com/)
 - [Movie (OMDb) API](http://www.omdbapi.com/)
