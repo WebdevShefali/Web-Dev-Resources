@@ -59,6 +59,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [Marvel API](https://developer.marvel.com/)
 - [Movie (OMDb) API](http://www.omdbapi.com/)
 - [NASA API](https://api.nasa.gov/)
+- [NetAPI](https://netapi.com/help/api/#json-api)
 - [News API](https://newsapi.org/)
 - [Open Food Facts API](https://world.openfoodfacts.org/data)
 - [OpenSea API](https://docs.opensea.io/)
