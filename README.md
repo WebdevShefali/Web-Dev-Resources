@@ -91,6 +91,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 
 - [Adobe Color](https://color.adobe.com/create)
 - [Color Palette Generator](https://bestlatestapps.com/tools/color-palette-generator/)
+- [Color Shades Generator](https://z-ax.com/hexcolor/color-shades-generator/)
 - [Coolors](https://coolors.co/)
 - [ColorHub](https://colorhub.app/)
 - [ColorHunt](https://colorhunt.co/)
