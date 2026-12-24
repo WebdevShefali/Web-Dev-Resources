@@ -183,6 +183,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [Railway](https://railway.com/)
 - [Render](https://render.com/)
 - [Shipvela](https://shipvela.com/)
+- [Simafri VPS for Students (partner schools)](https://www.simafri.com/en/free-vps-for-students/)
 - [Supabase](https://supabase.io/)
 - [Surge](https://surge.sh/)
 - [Vercel](https://vercel.com/)
