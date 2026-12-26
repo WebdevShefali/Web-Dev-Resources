@@ -331,6 +331,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [APPLORE PNG to SVG](https://applore.app/png-to-svg) - Free PNG to SVG converter for icons and logos, runs in the browser with no sign-up.
 - [AppScreen](https://appscreen.pro) - Free App Store and Google Play screenshot maker that runs in the browser.
 - [Article Banner](https://articlebanner.com/)
+- [AutoCat](https://autocatsol.com) - 176 Solana AI tools and 32 browser dev tools, including a token scan with rug check, holder and whale data, a JSON formatter, a regex tester and a PDF merge.
 - [AutoHorse](https://autohorse.top/en) - Open-source developer workbench with browser-local utilities (Cron builder, cURL to fetch, chmod matrix, JWT decoder, JSON to TypeScript, Regex tester, Base64/SHA-256, Unix timestamp) plus edge-cached GitHub README SVG spec cards and 2026 Wrapped receipts. No signup.
 - [BestJSON JSON Viewer](https://bestjson.com/json-viewer) - Explore nested JSON as a searchable tree and inspect keys, values and paths.
 - [CSS to Tailwind CSS Converter](https://styleshift.shefali.dev/)
