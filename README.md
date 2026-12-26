@@ -44,6 +44,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 
 ## APIs 🔥
 
+- [AllRatesToday API](https://allratestoday.com/open-api/)
 - [Chuck Norris Jokes API](https://api.chucknorris.io/)
 - [CloudConvert API](https://cloudconvert.com/api/v2)
 - [CoinPaprika API](https://coinpaprika.com/api/)
@@ -55,6 +56,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [GetYouTubeTranscript API](https://getyoutubetranscript.com/docs)
 - [GIPHY API](https://developers.giphy.com/docs/sdk)
 - [GitHub API](https://docs.github.com/en/rest)
+- [Health Vietnam API](https://github.com/healthvietnam/healthvietnam.com)
 - [IPStack](https://ipstack.com/)
 - [Marvel API](https://developer.marvel.com/)
 - [Movie (OMDb) API](http://www.omdbapi.com/)
@@ -70,6 +72,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [REST Countries API](https://restcountries.com/)
 - [Tempboxy API](https://tempboxy.com/temp-mail-api)
 - [TV Maze API](https://www.tvmaze.com/api)
+- [TypeMatchup API](https://www.typematchup.org/openapi.json)
 - [Unsplash API](https://unsplash.com/developers)
 - [VirusTotal API](https://developers.virustotal.com/reference)
 - [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts)
@@ -145,6 +148,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [1001FreeFonts](https://www.1001freefonts.com/)
 - [AbstractFonts](https://www.abstractfonts.com/)
 - [DaFont](https://www.dafont.com/)
+- [Design Details Typography](https://designdetails.io/typography)
 - [DevFonts](https://devfonts.gafi.dev/)
 - [FontFabric](https://www.fontfabric.com/)
 - [Fontjoy](https://fontjoy.com/)
@@ -328,22 +332,27 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [AppScreen](https://appscreen.pro) - Free App Store and Google Play screenshot maker that runs in the browser.
 - [Article Banner](https://articlebanner.com/)
 - [AutoCat](https://autocatsol.com) - 176 Solana AI tools and 32 browser dev tools, including a token scan with rug check, holder and whale data, a JSON formatter, a regex tester and a PDF merge.
+- [AutoHorse](https://autohorse.top/en) - Open-source developer workbench with browser-local utilities (Cron builder, cURL to fetch, chmod matrix, JWT decoder, JSON to TypeScript, Regex tester, Base64/SHA-256, Unix timestamp) plus edge-cached GitHub README SVG spec cards and 2026 Wrapped receipts. No signup.
 - [BestJSON JSON Viewer](https://bestjson.com/json-viewer) - Explore nested JSON as a searchable tree and inspect keys, values and paths.
 - [CSS to Tailwind CSS Converter](https://styleshift.shefali.dev/)
 - [Devtoolry](https://devtoolry.com/) - 300+ free developer, PDF, image and SEO tools that run in the browser, including JSON/CSS formatters, a regex tester and online compilers. No sign-up, files stay on your device.
+- [FairValid](https://fairvalid.com/help/api) - Email verification through a dashboard, REST API and hosted MCP. Account required; eligible accounts receive 300 shared free credits monthly, with paid top-ups available.
 - [iLoveDevTool](https://www.ilovedevtool.com/en-US) - Free online code playgrounds for Python, PHP, Java, C++ and Go with interactive stdin and multi-file projects, plus JSON/XML converters, formatters, text diff and regex testing. No signup.
 - [JFIF to JPG](https://jfiftojpg.app/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list&utm_content=webdevshefali) - Convert JFIF images to JPG or PNG in the browser, no upload, no re-compression.
 - [Kite](https://kite.new) - Design tool your AI agents and your team share: Claude, ChatGPT, Cursor or Codex draw real, editable layers through a hosted MCP server, and any frame copies out as HTML, React or Tailwind. Free plan.
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Free browser-local checks for authentication, quota, rate-limit and SSE failures in saved AI API responses; no account or API calls.
+- [LocalFileKit](https://www.getlocalfilekit.com) - Free image, PDF, audio and video tools for preparing web assets (compress, resize, convert to WebP/AVIF, merge or split PDFs, video to GIF) that run in the browser. Files never leave the device, no sign-up.
 - [Markdown Preview](https://freecodetools.org/markdown-preview/)
 - [Mint 3D Viewer](https://mint.gg/3d-viewer) - Free online 3D viewer that opens STL, OBJ, FBX, PLY and GLB files in the browser, no sign-up.
 - [NoCert](https://nocert.io/) - Monitors public and internal TLS certificates and sends expiry alerts. Free plan for professional use: 50 active certificates; account required.
 - [Nutilz](https://nutilz.com)
 - [PdfWord](https://pdfwordtools.pages.dev) - 61 free PDF tools that run 100% in your browser, no signup, no watermark.
+- [QuorumProof DMARC Checker](https://quorumproof.com/tools/dmarc-checker/) - Free no-signup DMARC record lookup and draft policy checker for p, sp, adkim, aspf, and rua tags.
 - [Snippet Editor](https://snippeteditor.com/)
 - [Unix Timestamp Converter](https://icodelab.dev/en/tools/unix-timestamp) - Convert Unix timestamps to dates and back in any IANA time zone, with auto-detection of seconds, milliseconds, microseconds and nanoseconds.
 - [URL Shortener](https://cliow.com/)
 - [VPS Host Review](https://vpshostreview.com/) - Independent VPS hosting review site with customer reviews and benchmark comparisons.
+- [WarpImage SVG Warper](https://warpimage.com/svg-warper) - Browser-based SVG warper that bends vector shapes into arcs, waves, bulges and perspective with 100% client-side processing. Free PNG export (no signup); optional Plus plan for vector SVG download.
 
 # Hi, I'm Shefali! 👋
 
