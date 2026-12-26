@@ -234,6 +234,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [ScrollReveal.js](https://scrollrevealjs.org/)
 - [Typed.js](https://mattboldt.com/demos/typed-js/)
 - [Velocity.js](http://velocityjs.org/)
+- [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/)
 - [Wow.js](https://wowjs.uk/)
 
 ## Learn CSS by Playing Games 🔥
