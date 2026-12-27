@@ -354,6 +354,8 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [VPS Host Review](https://vpshostreview.com/) - Independent VPS hosting review site with customer reviews and benchmark comparisons.
 - [WarpImage SVG Warper](https://warpimage.com/svg-warper) - Browser-based SVG warper that bends vector shapes into arcs, waves, bulges and perspective with 100% client-side processing. Free PNG export (no signup); optional Plus plan for vector SVG download.
 
+- [Zetrenoid](https://zetrenoid.com/) - Free browser-based data tools for CSV, Excel, JSONL, Parquet and SQLite files: clean, validate, merge, split, convert and view data with no signup. Files stay in the browser.
+
 # Hi, I'm Shefali! 👋
 
 You can connect with me on [X (Twitter)](https://x.com/Shefali__J)
