@@ -219,6 +219,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [Iconmonstr](https://iconmonstr.com/)
 - [Icons8](https://icons8.com/)
 - [Iconify](https://iconify.design/)
+- [IconZebra](https://www.iconzebra.com/)
 - [Lucide](https://lucide.dev/)
 - [Material Icons](https://material.io/resources/icons/)
 - [SVGHUB](https://www.svghub.com/)
