@@ -70,6 +70,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [Public APIs](https://publicapis.io/)
 - [Reddit API](https://www.reddit.com/dev/api/)
 - [REST Countries API](https://restcountries.com/)
+- [SeedTopic Subreddit Rule Pre-Check & OpenAPI](https://seedtopic.com/tools/subreddit-precheck?lang=en)
 - [Tempboxy API](https://tempboxy.com/temp-mail-api)
 - [TV Maze API](https://www.tvmaze.com/api)
 - [TypeMatchup API](https://www.typematchup.org/openapi.json)
