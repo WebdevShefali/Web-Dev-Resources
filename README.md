@@ -353,6 +353,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [URL Shortener](https://cliow.com/)
 - [VPS Host Review](https://vpshostreview.com/) - Independent VPS hosting review site with customer reviews and benchmark comparisons.
 - [WarpImage SVG Warper](https://warpimage.com/svg-warper) - Browser-based SVG warper that bends vector shapes into arcs, waves, bulges and perspective with 100% client-side processing. Free PNG export (no signup); optional Plus plan for vector SVG download.
+- [Zipline](https://zipline.fast) - Linux machines that run your GitHub Actions builds and tests. Free every month: 12,000 vCPU-minutes, or 6,000 minutes on a 2 vCPU machine.
 
 # Hi, I'm Shefali! 👋
 
