@@ -334,6 +334,8 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [AutoCat](https://autocatsol.com) - 176 Solana AI tools and 32 browser dev tools, including a token scan with rug check, holder and whale data, a JSON formatter, a regex tester and a PDF merge.
 - [AutoHorse](https://autohorse.top/en) - Open-source developer workbench with browser-local utilities (Cron builder, cURL to fetch, chmod matrix, JWT decoder, JSON to TypeScript, Regex tester, Base64/SHA-256, Unix timestamp) plus edge-cached GitHub README SVG spec cards and 2026 Wrapped receipts. No signup.
 - [BestJSON JSON Viewer](https://bestjson.com/json-viewer) - Explore nested JSON as a searchable tree and inspect keys, values and paths.
+- [Bunny Cleaner HEIC to JPG](https://bunnycleaner.com/heic-to-jpg/) - Convert iPhone photos to JPEG for web forms that reject HEIC files, without uploading the originals.
+- [Bunny Sign Signature Generator](https://sign.bunnypdf.com/signature-generator/) - Draw a signature and export a transparent PNG for an author bio or portfolio page.
 - [CSS to Tailwind CSS Converter](https://styleshift.shefali.dev/)
 - [Devtoolry](https://devtoolry.com/) - 300+ free developer, PDF, image and SEO tools that run in the browser, including JSON/CSS formatters, a regex tester and online compilers. No sign-up, files stay on your device.
 - [FairValid](https://fairvalid.com/help/api) - Email verification through a dashboard, REST API and hosted MCP. Account required; eligible accounts receive 300 shared free credits monthly, with paid top-ups available.
