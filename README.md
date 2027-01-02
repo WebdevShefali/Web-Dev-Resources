@@ -302,6 +302,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [Daisy UI](https://daisyui.com/)
 - [Headless UI](https://headlessui.com/)
 - [Hyper UI](https://www.hyperui.dev/)
+- [Magic UI](https://magicui.design/)
 - [Meraki UI](https://merakiui.com/)
 - [Tailblocks](https://tailblocks.cc/)
 - [Tailwind Color Generator](https://uicolors.app/)
