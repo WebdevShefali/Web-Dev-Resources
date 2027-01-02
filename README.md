@@ -82,6 +82,7 @@ Please adhere to this project's [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md).
 - [ASCII Table](https://asciitable.co/)
 - [HTML Cheat Sheet](https://htmlcheatsheet.com/)
 - [CSS Cheat Sheet](https://websitesetup.org/css3-cheat-sheet/)
+- [DeskCheatSheet](https://deskcheatsheet.com/)
 - [JavaScript Cheat Sheet](https://javascript.info/)
 - [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
 - [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
